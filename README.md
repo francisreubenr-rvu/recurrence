@@ -7,7 +7,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-d9480f?labelColor=1b1d21" alt="MIT licence"></a>
 </p>
 
-It's 7:47 PM and payments are failing. The engineer on call joined last month. A general assistant says what every runbook says: restart the pods, add more of them. Both of those made this exact outage worse three weeks ago.
+It's 7:47 PM and payments are failing. The engineer on call joined in September. A general assistant says what every runbook says: restart the pods, add more of them. Both of those made this exact outage worse three weeks ago.
 
 Recurrence knows that. It keeps the team's incident history in long-term memory and brings back the outages that look like this one, the fix that worked, the fixes that didn't, and how this engineer likes to be helped. When the page is closed, the outcome goes back into memory.
 
