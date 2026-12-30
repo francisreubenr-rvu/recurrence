@@ -14,6 +14,10 @@ Recurrence knows that. It keeps the team's incident history in long-term memory 
 > [!IMPORTANT]
 > This is a prototype. Tamarind Pay, its people and its 12 incidents are invented. All the tests run offline, and **no live call to Hindsight or Groq has been checked yet**.
 
+<p align="center">
+  <img src="docs/images/console.webp" alt="The console in offline mode: a payments page on the left, and the past incidents it recalled on the right." width="100%">
+</p>
+
 ## Try it without any keys
 
 You need Python 3.11 or newer.
